@@ -33,7 +33,7 @@ These are synthetic demonstration results, not investment or business impact.
 for stage, row in m['stages'].items():
     notes += f"| {stage} | {row['loans']:,} | {row['balance']:,.2f} | {row['weighted_ifrs_ecl']:,.2f} |\n"
 notes += '\n## Modeling assumptions and limitations\n'
-notes += '''The annual PD converts to a monthly conditional default probability. Monthly marginal default mass multiplies prior survival, LGD, projected EAD and a discount factor using the account effective-rate proxy. Short-horizon ECL includes lifetime workout losses associated with defaults in the next twelve months, capped at remaining maturity. Lifetime ECL uses every remaining month.
+notes += '''The annual PD converts to a monthly conditional default probability. Monthly marginal default mass multiplies prior survival, LGD, projected EAD and a discount factor using the account effective-rate proxy. Short-horizon ECL is the sum of the first twelve monthly loss buckets (marginal default mass times LGD times exposure, discounted from the default month), capped at remaining maturity. Lifetime ECL uses every remaining month.
 
 Stage assignment gives priority to default delinquency, then a delinquency backstop or a material relative and absolute PD increase. Defaulted accounts use drawn balance times discounted workout LGD, with undrawn commitments cancelled. This is a simplified cash-shortfall proxy without a separate recovery schedule. See source for the explicit staging thresholds and scenario parameters.
 
