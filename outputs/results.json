@@ -1,0 +1,70 @@
+{
+  "history_loans": 24000,
+  "train_loans": 18000,
+  "test_loans": 6000,
+  "train_defaults": 1796,
+  "test_defaults": 599,
+  "pd_test_auc": 0.8125469252432385,
+  "pd_test_brier": 0.07486251207708296,
+  "pd_test_predicted_mean": 0.1016727437837317,
+  "pd_test_observed_rate": 0.09983333333333333,
+  "lgd_test_mae": 0.08169680131235342,
+  "ccf_test_mae": 0.09736192081522778,
+  "ead_test_mae_usd": 1319.8542630899735,
+  "seed": 20261220,
+  "book_loans": 4000,
+  "book_balance_usd": 67268331.5785641,
+  "ifrs_ecl_usd": 8466428.858065046,
+  "cecl_lifetime_ecl_usd": 10415984.053718623,
+  "all_book_12m_ecl_usd": 7822173.358348288,
+  "ifrs_coverage_ratio": 0.12586054476729402,
+  "macro_overlay_vs_base_usd": 693374.6476713493,
+  "stages": {
+    "1": {
+      "loans": 3076,
+      "balance": 51590998.547575034,
+      "weighted_ecl_12m": 4634266.875987374,
+      "weighted_ecl_lifetime": 6583822.071640951,
+      "weighted_ifrs_ecl": 4634266.875987374
+    },
+    "2": {
+      "loans": 807,
+      "balance": 13599297.805297956,
+      "weighted_ecl_12m": 1957025.294657987,
+      "weighted_ecl_lifetime": 2601280.7943747463,
+      "weighted_ifrs_ecl": 2601280.7943747463
+    },
+    "3": {
+      "loans": 117,
+      "balance": 2078035.2256911257,
+      "weighted_ecl_12m": 1230881.1877029263,
+      "weighted_ecl_lifetime": 1230881.1877029263,
+      "weighted_ifrs_ecl": 1230881.1877029263
+    }
+  },
+  "scenarios": {
+    "base": {
+      "ecl_12m": 7155919.050332286,
+      "ecl_lifetime": 9605086.847975902,
+      "ifrs_ecl": 7773054.210393697
+    },
+    "downside": {
+      "ecl_12m": 11831740.716617404,
+      "ecl_lifetime": 15384566.967389818,
+      "ifrs_ecl": 12663463.764577543
+    },
+    "upside": {
+      "ecl_12m": 5811368.924127176,
+      "ecl_lifetime": 7880092.757275591,
+      "ifrs_ecl": 6349517.894566599
+    }
+  },
+  "versions": {
+    "python": "3.14.2",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  }
+}
